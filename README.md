@@ -5,7 +5,7 @@ Nosh Robotics computer vision intern take-home. SAM 2.1 Tiny provides point-prom
 - [Report](REPORT.pdf)
 - [Dataset inventory](results/dataset.json), [split manifest](results/split.csv), and [manual prompts](inputs/prompts.csv)
 - [Development experiments](results/experiments.csv) and [frozen configuration](results/final_config.json)
-- [Tracking run summary](results/tracking.json)
+- [Annotated tracking video](https://drive.google.com/file/d/1BlR0tuD1OmfTWgfcg5pSzb0SM9mL_B0E/view?usp=drive_link) and [tracking run summary](results/tracking.json)
 - [Eval metrics](results/eval/metrics.json), [per-image scores](results/eval/per_image.csv), [distributions](results/eval/distribution.png), and [ranked examples](results/eval/examples)
 - [Interview notes](INTERVIEW_NOTES.md)
 
@@ -57,7 +57,7 @@ The profile restricts detection to the tabletop and demonstration interval and a
 - `outputs/reference/ids/` contains 16-bit PNGs with 0 for background and the one-based prompt index for each SAM instance. `binary/` and `overlays/` contain the corresponding unions and visual checks. See [reference examples](results/reference_examples.jpg) for several audited scenes. [Reference audit](results/reference_audit.csv) records SAM quality scores, pixel areas, and statuses.
 - `outputs/prediction/` contains classical eval instance IDs in the same PNG format. Error panels show agreement in green, extra foreground in red and missed foreground in blue.
 - The split is 88 dev / 22 eval, using manually grouped capture scenes and DCT perceptual hashes. The reference contains SAM masks based on independent prompt points. Human contours were unavailable, so eval measures agreement with SAM.
-- The official video is credited to MocomiKids. The annotated source-footage copy is saved locally as `outputs/annotated.mp4`. The source listing did not provide a reuse license, so public sharing of that copy is pending permission.
+- The tracking command writes the annotated video to `outputs/annotated.mp4`. The original footage is credited to MocomiKids.
 
 ## Sources and disclosure
 

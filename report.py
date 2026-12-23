@@ -198,8 +198,8 @@ def make_report():
                   "Motion gating controls reassociation and short gaps preserve IDs. A hand can hide enough "
                   "of an egg for segmentation to drop the box. Identity through complete occlusion remains "
                   "uncertain. The full output was decoded and representative frames were visually checked."),
-        paragraph("<b>Video file</b> · outputs/annotated.mp4. Public Drive sharing is pending permission "
-                  "to redistribute the source footage."),
+        paragraph(link("https://drive.google.com/file/d/1BlR0tuD1OmfTWgfcg5pSzb0SM9mL_B0E/view?usp=drive_link",
+                       "Watch the annotated tracking video on Google Drive") + ". Original footage by MocomiKids."),
         paragraph("Reproduction and sources", "section"),
         paragraph("The repository contains pinned environments, the grouped split and point prompts, "
                   "the experiment log and frozen settings, raw scores, ranked visuals and smoke tests. "
