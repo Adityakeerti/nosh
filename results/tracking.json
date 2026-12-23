@@ -1,0 +1,14 @@
+{
+  "frames": 1440,
+  "fps": 24.0,
+  "width": 1280,
+  "height": 720,
+  "active_frames": 786,
+  "frames_with_tracks": 767,
+  "frames_with_two_tracks": 569,
+  "distinct_ids": 2,
+  "detections_by_id": {
+    "1": 635,
+    "2": 701
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "trial": "09_high_contrast",
+  "settings": {
+    "close_size": 11,
+    "ellipse_iou": 0.74,
+    "max_area": 0.3,
+    "max_objects": 6,
+    "min_area": 0.006,
+    "min_contrast": 11,
+    "mode": "hybrid",
+    "open_size": 5,
+    "saturation": 64,
+    "solidity": 0.86,
+    "value": 135,
+    "watershed": false
+  },
+  "split_sha256": "dd80771fdde284006f02eea8b7691dabc730c59eaa5fd39e4d9200eeacc55539",
+  "selection_metric": "dev macro IoU, then lower count MAE"
+}

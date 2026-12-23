@@ -1,0 +1,12 @@
+.venv/
+.venv-cuda/
+__pycache__/
+*.py[cod]
+data/
+weights/
+outputs/
+*.mp4
+*.zip
+*.pt
+.env
+.env.*
